@@ -12,7 +12,7 @@
 - En esta implementación, utilicé el método *Actor-Critic* en el *environment* Lunar Lander.
 - Utilicé 2 redes, actor y critic, donde el primero selecciona la acción, y el segundo evalúa dicha decisión.
 - Advantage function:
-  - Para evitar la gran varianza e inestabilidad del gradiente durante el entrenamiento, utilicé una *advantage function*, específicamente el 'TD-Error': 
+  - Para evitar la gran varianza e inestabilidad del gradiente durante el entrenamiento, utilicé una *advantage function*, específicamente el 'TD-Error'. 
 
 <p align="center">
   <img src="./IMGS/LunarLander.png" width="300">
