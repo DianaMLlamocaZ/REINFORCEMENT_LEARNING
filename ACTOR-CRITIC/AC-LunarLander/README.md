@@ -62,3 +62,5 @@
     </tr>
   </table>
 </div>
+
+- **NOTA:** El *'reward final'* que se ve en la imagen es el **promedio** de rewards del total episodios.
