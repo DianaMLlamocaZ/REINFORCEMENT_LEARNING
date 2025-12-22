@@ -21,9 +21,21 @@
 </p>
 
 # Arquitectura
-
+- **Actor:**
+  - 3 capas lineales: 2 *layers* seguidas por la *ReLU function*, y 1 *layer* seguida por la *SoftMax function*, necesarias para introducir no linealidad y tener una distribución categórica en la última capa.
+- **Critic:**
+  - 3 capas lineales: 2 *layers* seguidas por la *ReLU function* y 1 *final layer* (con una neurona) que representa el *state value* V(s).
 
 # Entrenamiento
+- Losses:
+  - **Actor Loss:**
+    <div>
+      <img src="./IMGS/ActorLoss.png">
+    </div>
 
+  - **Critic Loss:**
+    <div>
+      <img src="./IMGS/CriticLoss.png">
+    </div>
 
 # Testing
