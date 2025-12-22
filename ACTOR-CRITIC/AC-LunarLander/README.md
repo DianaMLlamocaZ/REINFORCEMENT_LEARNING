@@ -16,5 +16,5 @@
   <div align="center">
     <img src="./IMGS/LunarLander.png" width="400">
     <img src="./IMGS/Actor-Critic.jpg" width="400">
-    <img src="./IMGS/AdvantageFunction.JPG" width="400>
+    <img src="./IMGS/AdvantageFunction.JPG" width="400">
   </div>
