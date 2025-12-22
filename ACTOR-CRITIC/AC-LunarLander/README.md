@@ -42,7 +42,6 @@
 
 - **Normalización de rewards:**
   - Durante el entrenamiento, realicé la normalización de *rewards* para que estén en un rango pequeño y evitar la desestabilización del entrenamiento (lo cual llevó a buenos resultados cuando se compara el entrenamiento con *rewards* no normalizadas):
-    - Img1    - Img2
 
 - **NOTA:**
   - Los gradientes de los parámetros son calculados al terminar un episodio. Es decir, utilicé la media (*average*) de ambas *losses* en un *episode* para actualizar los pesos. 
