@@ -40,7 +40,7 @@
       <img src="./IMGS/CriticLoss.png">
     </div>
 
-- Normalización de rewards:
+- **Normalización de rewards:**
   - Durante el entrenamiento, realicé la normalización de *rewards* para que estén en un rango pequeño y evitar la desestabilización del entrenamiento (lo cual llevó a buenos resultados cuando se compara el entrenamiento con *rewards* no normalizadas):
     - Img1    - Img2
 
