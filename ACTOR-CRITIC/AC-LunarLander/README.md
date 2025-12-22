@@ -13,6 +13,6 @@
 - Utilicé 2 redes, actor y critic, donde el primero selecciona la acción, y el segundo evalúa dicha decisión.
 - Advantage function:
   - Para evitar la gran varianza e inestabilidad del gradiente durante el entrenamiento, utilicé una *advantage function*, específicamente el 'TD-Error': 
-  <div align="center">
+  <div>
     <img src="./IMGS/AdvantageFunction.JPG" width="500">
   </div>
