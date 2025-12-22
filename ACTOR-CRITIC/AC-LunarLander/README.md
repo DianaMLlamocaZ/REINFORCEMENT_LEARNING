@@ -6,4 +6,4 @@
 - **[training.py](./training.py):**
   - Archivo que contiene el código del entrenamiento conjunto de ambos modelos.
 - **[testing.py](./testing.py):**
-  - Archivo que contiene el código para el *testing* del *actor model* (en 'n' episodios) luego del entrenamiento.
+  - Archivo que contiene el código para el *testing* del *actor model* (en 'n' episodios).
