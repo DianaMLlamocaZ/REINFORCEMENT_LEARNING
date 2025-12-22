@@ -48,3 +48,7 @@
   - Los gradientes de los parámetros son calculados al terminar un episodio. Es decir, utilicé la media (*average*) de ambas *losses* en un *episode* para actualizar los pesos. 
 
 # Testing
+- A continuación, muestro al agente en 5 episodios de test:
+  <div align="center">
+    <img src="./IMGS/lunar_lander_rewards.gif">
+  </div>
