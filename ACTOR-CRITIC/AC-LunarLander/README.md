@@ -49,7 +49,16 @@
 
 # Testing
 - A continuación, muestro al agente en 5 episodios de test:
-  <p align="center">
-    <img src="./IMGS/lunar_lander.gif" width=400>
-    <img src="./IMGS/MeanRewards.JPG" width=400>
-  </p>
+
+  <div align="center">
+  <table>
+    <tr>
+      <td align="center" style="vertical-align: middle;">
+        <img src="./IMGS/lunar_lander.gif" width="300px" />
+      </td>
+      <td align="center" style="vertical-align: middle;">
+        <img src="/IMGS/MeanRewards.JPG" width="300px" />
+      </td>
+    </tr>
+  </table>
+</div>
