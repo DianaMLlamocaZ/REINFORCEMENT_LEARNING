@@ -57,7 +57,7 @@
         <img src="./IMGS/lunar_lander.gif" width="300px" />
       </td>
       <td align="center" style="vertical-align: middle;">
-        <img src="/IMGS/MeanRewards.JPG" width="300px" />
+        <img src="./IMGS/MeanRewards.JPG" width="300px" />
       </td>
     </tr>
   </table>
