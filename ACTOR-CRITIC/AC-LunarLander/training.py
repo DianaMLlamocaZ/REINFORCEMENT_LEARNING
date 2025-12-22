@@ -115,7 +115,6 @@ for episodio in range(episodios):
     opt_critic.step(),opt_actor.step()
 
 
-    #rewards_final.append(np.mean(np.array(rewards_episodio))) #Media de los reward de 1 episodio
     rewards_final.append(np.sum(np.array(rewards_episodio)))
     
     
