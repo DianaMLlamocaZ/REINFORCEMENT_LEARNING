@@ -14,5 +14,5 @@
 - Advantage function:
   - Para evitar la gran varianza e inestabilidad del gradiente durante el entrenamiento, utilicé una *advantage function*, específicamente el 'TD-Error': 
   <div align="center">
-    <img src="./IMGS/AdvantageFunction.JPG" width="100">
+    <img src="./IMGS/AdvantageFunction.JPG" width="500">
   </div>
