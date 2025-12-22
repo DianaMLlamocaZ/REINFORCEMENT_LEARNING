@@ -35,8 +35,6 @@ rewards_final=deque(iterable=[],maxlen=100)
 for episodio in range(episodios):
     state=torch.from_numpy(env.reset()[0]) #torch.size([8])
     
-    #advantage_values,logas_critic=[],[]
-    #td_error,rewards_episodio=[],[]
 
     rewards_episodio=[]
     log_actions,v_states=[],[]
