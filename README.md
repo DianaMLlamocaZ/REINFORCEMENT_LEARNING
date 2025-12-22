@@ -13,5 +13,5 @@
 3. **POLICY-BASED METHODS: POLICY GRADIENT**
    - [Policy_Gradient](./POLICY-GRADIENT): Aquí almaceno proyectos de aprendizaje por refuerzo basados en *policy-based methods* (from scratch), algoritmos que emplean el cálculo de gradientes para entrenar la política directamente.
 
-4. **ACTOR-CRITIC_**
+4. **ACTOR-CRITIC:**
    - [ActorCritic](./ACTOR-CRITIC): Aquí almaceno proyectos de aprendizaje por refuerzo que implementan la arquitectura Actor-Critic (from scratch) para reducir la varianza.
