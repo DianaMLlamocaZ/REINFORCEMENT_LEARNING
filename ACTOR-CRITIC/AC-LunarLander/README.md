@@ -40,4 +40,7 @@
       <img src="./IMGS/CriticLoss.png">
     </div>
 
+  - **NOTA:**
+    - Los gradientes de los parámetros son calculados al terminar un episodio. Es decir, utilicé la media (*average*) de ambas *losses* en un *episode* para actualizar los pesos. 
+
 # Testing
