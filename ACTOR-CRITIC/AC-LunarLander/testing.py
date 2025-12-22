@@ -25,7 +25,6 @@ for episodio in range(episodios):
     state=env.reset()[0]
     end=False
     rewards_episodio_int=0
-    #rewards_episodio_int=[]
 
     while not end:
 
