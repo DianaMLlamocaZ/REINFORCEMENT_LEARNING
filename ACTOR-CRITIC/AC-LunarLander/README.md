@@ -19,3 +19,11 @@
   <img src="./IMGS/Actor-Critic.jpg" width="300">
   <img src="./IMGS/AdvantageFunction.JPG" width="300">
 </p>
+
+# Arquitectura
+
+
+# Entrenamiento
+
+
+# Testing
