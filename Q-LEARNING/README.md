@@ -5,9 +5,3 @@
 
 2. **Q-Learning - Taxi**
    - [Q-Learning_Taxi](./RL%20-%20TAXI): Implementación del algoritmo Q-Learning desde cero para entrenar a un agente (taxi), que aprenda a recoger al pasajero del lugar donde se encuentra y lo lleve a uno de los paraderos disponibles.
-   
-## Contacto
-
-Si tienes preguntas o estás interesado en colaborar, no dudes en contactarme:
-
-- [LinkedIn](https://www.linkedin.com/in/diana-marysabell-llamoca-z%C3%A1rate-44489130a/)
